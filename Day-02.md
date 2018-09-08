@@ -1,24 +1,24 @@
-#关于web框架、这里使用vapor
+# 关于web框架、这里使用vapor
 
-##使用 `vapor --help` 命令我们可以看到有几种模板可供我们使用。
+## 使用 `vapor --help` 命令我们可以看到有几种模板可供我们使用。
 
 * 这里也主要是使用这些来搭建。
 
-##Api模板
+## Api模板
 
 ```
 vapor new Hello --template=api
 
 ```
 
-##Web模板
+## Web模板
 
 ```
 vapor new Hello --template=api
 
 ```
-#因为有模板，所以会简单很多。
-##这里不再进行编写ORM，这里介绍一下vapor的Fluent
+# 因为有模板，所以会简单很多。
+## 这里不再进行编写ORM，这里介绍一下vapor的Fluent
 如果出错可以看[官方文档](https://docs.vapor.codes/2.0/fluent/getting-started/)
 
 * Fluent provides an easy, simple, and safe API for working with your persisted data. Each database table/collection is represented by a Model that can be used to interact with the data. Fluent supports common operations like creating, reading, updating, and deleting models. It also supports more advanced operations like joining, relating, and soft deleting.
