@@ -1,6 +1,6 @@
 ##这里是仿造廖旭峰老师的[python3](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432339008728d0ddbe19ee594980be3f0644a9371894000)教程进行编写的。
 
-这里流程和廖旭峰老师的也大致相同,如果不懂可以先看下他的教程。
+这里流程和廖旭峰老师的也大致相同,如果我写的不清晰可以先看下他的教程。
 
 * [Day 01]() vapor 安装
 * [Day 02]() 数据持久化的简单介绍
@@ -13,3 +13,5 @@
 * [Day 09]() 完成webApp
 * [Day 10]() 部署webApp
 * [Day 11]() 编写移动App
+
+## [项目地址](https://git.coding.net/VinerFiner/Vapor_Blog.git)
